@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6066eebed18948840bae2c6772686373, type: 3}
+  m_Name: 6
+  m_EditorClassIdentifier: Assembly-CSharp::ImagenData
+  imagen: {fileID: 21300000, guid: b81c8c3ed22814a489232950c1ff298c, type: 3}
+  descripcion: Creo que soy de porcelana
